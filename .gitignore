@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+.venv/
+
+# Large model files
+backend/models/**/*.safetensors
+backend/models/**/*.bin
+backend/models/**/*.onnx
+backend/models/**/*.pt
+backend/models/**/*.pth
+
+# Node.js
+node_modules/
+dist/
+
+# Environment variables (contain secrets)
+.env
+.env.local
+.env.*.local
+backend/.env
+infra/.env
+infra/deploy.env
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+logs/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Archives
+*.tar.gz
+*.zip
+*.rar

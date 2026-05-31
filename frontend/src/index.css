@@ -1,0 +1,58 @@
+:root {
+  font-family: 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color: #1f2937;
+  background: #f4f1ea;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  --bg-canvas: #f4f1ea;
+  --bg-muted: #ede7dc;
+  --surface-0: rgba(255, 252, 247, 0.94);
+  --surface-1: #fffdf9;
+  --surface-2: #f7f1e6;
+  --border-soft: rgba(120, 98, 69, 0.18);
+  --border-strong: rgba(120, 98, 69, 0.3);
+  --text-primary: #1f2937;
+  --text-secondary: #5f5a52;
+  --text-tertiary: #857b70;
+  --accent-ink: #2c4b57;
+  --accent-soft: #dde7e8;
+  --accent-warm: #7b5a3a;
+  --danger-soft: #fbe9e4;
+  --danger-text: #9b3d24;
+  --success-soft: #e5efe8;
+  --success-text: #2f5d46;
+  --shadow-soft: 0 12px 36px rgba(87, 71, 47, 0.08);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  min-width: 320px;
+  background:
+    radial-gradient(circle at top left, rgba(214, 198, 171, 0.16), transparent 24%),
+    linear-gradient(180deg, #f6f2eb 0%, #f3eee8 48%, #f1ebe2 100%);
+}
+
+a {
+  color: inherit;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}

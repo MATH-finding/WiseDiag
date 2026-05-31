@@ -1,0 +1,44 @@
+/* 流式输出样式 */
+.summary-note--streaming {
+  border-left: 3px solid #4a90e2;
+  background: linear-gradient(90deg, rgba(74, 144, 226, 0.05) 0%, transparent 100%);
+  animation: pulse 2s ease-in-out infinite;
+}
+
+.streaming-indicator {
+  color: #4a90e2;
+  font-weight: 600;
+  font-size: 0.9rem;
+  margin-bottom: 0.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.streaming-indicator::before {
+  content: '';
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  background: #4a90e2;
+  border-radius: 50%;
+  animation: blink 1s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    border-left-color: #4a90e2;
+  }
+  50% {
+    border-left-color: #2c5aa0;
+  }
+}
+
+@keyframes blink {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.3;
+  }
+}
